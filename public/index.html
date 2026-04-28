@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Головна сторінка — Лабораторна робота 2">
+  <title>Головна — Lab 2</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="/" class="logo">Lab 2</a>
+      <ul>
+        <li><a href="/" class="active">Головна</a></li>
+        <li><a href="/about">Про нас</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Ласкаво просимо!</h1>
+      <p>Це головна сторінка лабораторної роботи №2 з веб-технологій.</p>
+      <a href="/about" class="btn">Дізнатися більше</a>
+    </section>
+
+    <section class="features">
+      <div class="card">
+        <h2>Конфігурація</h2>
+        <p>Порт, шляхи до логів та публічної папки зберігаються в <code>.env</code> файлі.</p>
+      </div>
+      <div class="card">
+        <h2>Логування</h2>
+        <p>Кожен запит записується у файл логів у форматі JSON з часом обробки.</p>
+      </div>
+      <div class="card">
+        <h2>Статичні файли</h2>
+        <p>Сервер віддає HTML, CSS, JS та зображення з папки <code>public/</code>.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Лабораторна робота 2 — Node.js HTTP Server</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+
+</html>

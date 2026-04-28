@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Сторінка «Про нас» — Лабораторна робота 2">
+  <title>Про нас — Lab 2</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <header>
+    <nav>
+      <a href="/" class="logo">Lab 2</a>
+      <ul>
+        <li><a href="/">Головна</a></li>
+        <li><a href="/about" class="active">Про нас</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Про цей проєкт</h1>
+      <p>Цей проєкт створено в рамках лабораторної роботи №2 з дисципліни «Веб-технології».</p>
+    </section>
+
+    <section class="about-content">
+      <div class="card wide">
+        <h2>Мета роботи</h2>
+        <p>Навчитися організовувати Node.js-проєкт із розділенням відповідальності: конфігурація через
+          <code>.env</code>, логування запитів у файл та віддача статичних файлів.</p>
+      </div>
+      <div class="card wide">
+        <h2>Технології</h2>
+        <ul class="tech-list">
+          <li><strong>Node.js</strong> — серверне середовище виконання JavaScript</li>
+          <li><strong>http</strong> — вбудований модуль для створення HTTP-сервера</li>
+          <li><strong>fs / path</strong> — робота з файловою системою та шляхами</li>
+          <li><strong>dotenv</strong> — завантаження змінних середовища з файлу <code>.env</code></li>
+        </ul>
+      </div>
+      <div class="card wide">
+        <h2>Структура проєкту</h2>
+        <pre><code>Lab_2_Web/
+├── .env
+├── .gitignore
+├── package.json
+├── public/
+│   ├── index.html
+│   ├── about.html
+│   ├── styles.css
+│   └── script.js
+└── src/
+    ├── server.js
+    ├── config/
+    │   └── env.js
+    └── utils/
+        ├── logger.js
+        └── contentType.js</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Лабораторна робота 2 — Node.js HTTP Server</p>
+  </footer>
+
+  <script src="/script.js"></script>
+</body>
+
+</html>
